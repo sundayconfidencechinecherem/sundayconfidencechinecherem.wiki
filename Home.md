@@ -23,17 +23,7 @@ Month 4: JavaScript Basics
 
 Month 5: DOM Manipulation
   Week 1-2: Selecting elements, events
-  Week 3-4: Form handling, dynamic content
-
-Month 6: Modern JavaScript
-  Week 1-2: ES6+ features, async/await
-  Week 3-4: APIs, fetch, local storage
-Months 7-9: Frontend Framework (React)
-text
-Month 7: React Fundamentals
-  Week 1-2: Components, JSX, props
-  Week 3-4: State, event handling
-
+  Week 3-4: Form handling, dynamic c
 Month 8: React Intermediate
   Week 1-2: Hooks, useEffect, conditional rendering
   Week 3-4: Forms, routing basics
