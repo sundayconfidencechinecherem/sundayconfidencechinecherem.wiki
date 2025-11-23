@@ -1,1 +1,1 @@
-Removing Home page
+hi new page
